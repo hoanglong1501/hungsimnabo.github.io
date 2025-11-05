@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website cá nhân của Hùng</title>
+  <meta name="description" content="Website cá nhân của Hùng – portfolio, dự án và liên hệ.">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* Reset cơ bản */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #111;
+      color: #eee;
+      line-height: 1.6;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+      background: linear-gradient(135deg, #000 0%, #222 100%);
+      padding: 20px;
+    }
+
+    header img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      border: 3px solid #fff;
+      margin-bottom: 20px;
+      object-fit: cover;
+      transition: transform 0.3s;
+    }
+
+    header img:hover {
+      transform: scale(1.1);
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+      font-weight: 700;
+    }
+
+    header p {
+      font-size: 1.2em;
+      color: #bbb;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+
+    nav a {
+      padding: 12px 25px;
+      background-color: #eee;
+      color: #111;
+      font-weight: 600;
+      border-radius: 30px;
+      transition: all 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #111;
+      color: #fff;
+      border: 2px solid #fff;
+    }
+
+    section {
+      padding: 80px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    section h2 {
+      font-size: 2em;
+      margin-bottom: 20px;
+      color: #fff;
+      border-left: 5px solid #fff;
+      padding-left: 10px;
+    }
+
+    section p, section ul { font-size: 1.1em; color: #ccc; }
+
+    section ul { list-style-type: disc; margin-left: 20px; }
+
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      background-color: #000;
+      color: #888;
+      font-size: 0.9em;
+    }
+
+    /* Nút liên hệ nổi bật */
+    .btn-contact {
+      display: inline-block;
+      padding: 12px 25px;
+      margin-top: 20px;
+      background-color: #fff;
+      color: #111;
+      font-weight: 600;
+      border-radius: 30px;
+      transition: 0.3s;
+    }
+
+    .btn-contact:hover {
+      background-color: #111;
+      color: #fff;
+      border: 2px solid #fff;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      header h1 { font-size: 2em; }
+      nav { flex-direction: column; gap: 10px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="https://via.placeholder.com/140" alt="Avatar">
+    <h1>Hùng</h1>
+    <p>Chào mừng đến với không gian cá nhân hiện đại của tôi</p>
+    <nav>
+      <a href="#about">Giới thiệu</a>
+      <a href="#projects">Dự án</a>
+      <a href="#contact">Liên hệ</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>Giới thiệu</h2>
+    <p>Mình là Hùng, một lập trình viên đam mê công nghệ hiện đại. Mình thích xây dựng các dự án web năng động, sáng tạo và tối ưu trải nghiệm người dùng.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Dự án</h2>
+    <ul>
+      <li>Website bán hàng trực tuyến</li>
+      <li>Ứng dụng quản lý công việc</li>
+      <li>Portfolio cá nhân với thiết kế tối giản</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Liên hệ</h2>
+    <p>Email: hung@example.com</p>
+    <p>Mạng xã hội:</p>
+    <ul>
+      <li><a href="https://facebook.com/hung123" target="_blank">Facebook</a></li>
+      <li><a href="https://instagram.com/hung123" target="_blank">Instagram</a></li>
+      <li><a href="https://twitter.com/hung123" target="_blank">Twitter</a></li>
+    </ul>
+    <a href="mailto:hung@example.com" class="btn-contact">Gửi Email</a>
+  </section>
+
+  <footer>
+    &copy; 2025 Hùng. All rights reserved.
+  </footer>
+
+</body>
+</html>
